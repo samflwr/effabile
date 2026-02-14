@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="it" data-page="home">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f2" />
+    <title>Effabile</title>
+    <meta
+      name="description"
+      content="Effabile: un'esperienza editoriale moderna. Ciò che può essere detto, espresso, descritto."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/effabile.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Salta al contenuto</a>
+
+    <header id="site-header"></header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="hero__kicker">Notizie editoriali, progettate per la chiarezza.</p>
+            <h1 class="hero__title">
+              Effabile
+              <span class="hero__titleSub">la parola per ciò che si può dire.</span>
+            </h1>
+            <p class="hero__lead">
+              <span class="italic">Aggettivo italiano</span> che descrive qualcosa che può essere detto,
+              espresso o descritto a parole. Indica ciò che è dicibile o comunicabile, ponendosi come il
+              contrario di <span class="italic">ineffabile</span>.
+            </p>
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="news.html">Apri Notizie</a>
+              <button class="btn btn--ghost" type="button" data-action="open-palette">
+                Cerca <span class="kbd">⌘K</span>
+              </button>
+            </div>
+            <div class="hero__meta">
+              <div class="pill">
+                <span class="pill__label">Oggi</span>
+                <span class="pill__value" id="today-label">Edizione</span>
+              </div>
+              <div class="pill">
+                <span class="pill__label">Segnale</span>
+                <span class="pill__value">Meno rumore, più senso</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__stage" aria-hidden="true">
+            <div class="stageCard stageCard--a reveal">
+              <div class="stageCard__top">
+                <span class="badge">Copertina</span>
+                <span class="dot"></span>
+              </div>
+              <div class="stageCard__title">La settimana, in ciò che possiamo dire</div>
+              <div class="stageCard__line"></div>
+              <div class="stageCard__line stageCard__line--short"></div>
+            </div>
+            <div class="stageCard stageCard--b reveal">
+              <div class="stageCard__top">
+                <span class="badge badge--ink">Analisi</span>
+                <span class="dot"></span>
+              </div>
+              <div class="stageCard__title">Un formato per ogni ritmo</div>
+              <div class="stageCard__line"></div>
+              <div class="stageCard__line stageCard__line--short"></div>
+            </div>
+            <div class="stageOrb"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lane">
+        <div class="wrap">
+          <div class="lane__head">
+            <h2 class="lane__title">Edizione di oggi</h2>
+            <div class="lane__meta">
+              <a class="link" href="news.html?sort=newest">Vedi tutto</a>
+            </div>
+          </div>
+          <div class="lane__grid" id="edition-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="lane lane--split">
+        <div class="wrap split">
+          <div class="split__main">
+            <div class="lane__head">
+              <h2 class="lane__title">Ultimi</h2>
+              <div class="lane__meta">
+                <button class="btn btn--chip" type="button" data-action="toggle-reading-list">
+                  Lista lettura <span class="pillCount" id="reading-count">0</span>
+                </button>
+              </div>
+            </div>
+            <div class="list" id="latest-list" aria-live="polite"></div>
+          </div>
+
+          <aside class="split__aside">
+            <div class="panel reveal">
+              <div class="panel__head">
+                <h3 class="panel__title">Temi</h3>
+                <p class="panel__sub">Una tassonomia pulita. Tocca per filtrare le notizie.</p>
+              </div>
+              <div class="topicRow" id="topics-row"></div>
+            </div>
+
+            <div class="panel panel--tight reveal">
+              <div class="panel__head">
+                <h3 class="panel__title">Scorciatoie</h3>
+                <p class="panel__sub">Per chi legge in fretta.</p>
+              </div>
+              <div class="shortcutList">
+                <div class="shortcut">
+                  <span class="kbd">⌘K</span>
+                  <span>Cerca / Palette comandi</span>
+                </div>
+                <div class="shortcut">
+                  <span class="kbd">B</span>
+                  <span>Salva articolo</span>
+                </div>
+                <div class="shortcut">
+                  <span class="kbd">S</span>
+                  <span>Modalità lettura con grazie</span>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script src="assets/js/boot.js"></script>
+    <script type="module" src="assets/js/entry.js"></script>
+  </body>
+</html>

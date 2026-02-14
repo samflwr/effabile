@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f6f3"/>
+      <stop offset="0.55" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f6f5f2"/>
+    </linearGradient>
+    <radialGradient id="r1" cx="30%" cy="25%" r="70%">
+      <stop offset="0" stop-color="#0a84ff" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#0a84ff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#0a84ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="r2" cx="82%" cy="18%" r="75%">
+      <stop offset="0" stop-color="#ff3b30" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#ff3b30" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="b" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="420" cy="220" r="420" fill="url(#r1)" filter="url(#b)"/>
+  <circle cx="1320" cy="170" r="520" fill="url(#r2)" filter="url(#b)"/>
+  <path d="M-40 690C190 560 360 540 620 590c320 62 520 30 760-90 210-104 300-108 420-82v572H-40z"
+    fill="#0b0d12" fill-opacity="0.04"/>
+  <path d="M-40 790c240-110 480-120 760-40 280 80 560 70 880-40v230H-40z"
+    fill="#0b0d12" fill-opacity="0.03"/>
+</svg>
+

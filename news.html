@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="it" data-page="news">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f2" />
+    <title>Notizie | Effabile</title>
+    <meta name="description" content="Notizie Effabile: brevi, analisi, interviste, approfondimenti, dirette." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/effabile.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Salta al contenuto</a>
+    <header id="site-header"></header>
+
+    <main id="main">
+      <section class="pageHead">
+        <div class="wrap pageHead__grid">
+          <div>
+            <p class="kicker">Notizie</p>
+            <h1 class="pageTitle">Il feed, senza l'effetto feed.</h1>
+            <p class="pageLead">
+              Filtra per tema, formato e segnale. Salva gli articoli per dopo. Tutto gira su file statici,
+              progettati per GitHub Pages.
+            </p>
+          </div>
+
+          <div class="pageHead__panel">
+            <div class="filters" role="search">
+              <label class="field">
+                <span class="field__label">Cerca</span>
+                <input
+                  class="input"
+                  type="search"
+                  id="q"
+                  name="q"
+                  placeholder="Titolo, autore, tag..."
+                  autocomplete="off"
+                />
+              </label>
+
+              <div class="filters__row">
+                <label class="field">
+                  <span class="field__label">Tema</span>
+                  <select class="select" id="topic" name="topic"></select>
+                </label>
+                <label class="field">
+                  <span class="field__label">Formato</span>
+                  <select class="select" id="format" name="format">
+                    <option value="">Tutti</option>
+                    <option value="Breve">Breve</option>
+                    <option value="Analisi">Analisi</option>
+                    <option value="Intervista">Intervista</option>
+                    <option value="Approfondimento">Approfondimento</option>
+                    <option value="Diretta">Diretta</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span class="field__label">Ordina</span>
+                    <select class="select" id="sort" name="sort">
+                    <option value="newest">Più recenti</option>
+                    <option value="oldest">Più vecchi</option>
+                    <option value="signal">Segnale</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="filters__row filters__row--actions">
+                <button class="btn btn--primary" type="button" id="apply">Applica</button>
+                <button class="btn btn--ghost" type="button" id="reset">Reimposta</button>
+                <button class="btn btn--chip" type="button" data-action="toggle-reading-list">
+                  Lista lettura <span class="pillCount" id="reading-count">0</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lane lane--split">
+        <div class="wrap split">
+          <div class="split__main">
+            <div class="feedHead">
+              <div class="feedHead__left">
+                <h2 class="lane__title">Risultati</h2>
+                <p class="muted" id="results-meta">Caricamento…</p>
+              </div>
+              <div class="feedHead__right">
+                <button class="btn btn--ghost" type="button" data-action="open-palette">
+                  Comandi <span class="kbd">⌘K</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="feed" id="results" aria-live="polite"></div>
+            <div class="feedMore">
+              <button class="btn btn--chip" id="more" type="button">Carica altro</button>
+            </div>
+          </div>
+
+          <aside class="split__aside">
+            <div class="panel reveal">
+              <div class="panel__head">
+                <h3 class="panel__title">Segnali</h3>
+                <p class="panel__sub">Una scansione rapida di ciò che conta adesso.</p>
+              </div>
+              <div class="signalList" id="signals"></div>
+            </div>
+
+            <div class="panel panel--tight reveal">
+              <div class="panel__head">
+                <h3 class="panel__title">Formati</h3>
+                <p class="panel__sub">Storie, progettate con intenzione.</p>
+              </div>
+              <div class="formatList">
+                <a class="formatLink" href="news.html?format=Breve">
+                  <span class="badge">Breve</span>
+                  <span>Aggiornamenti rapidi e netti</span>
+                </a>
+                <a class="formatLink" href="news.html?format=Analisi">
+                  <span class="badge badge--ink">Analisi</span>
+                  <span>Contesto e inferenze</span>
+                </a>
+                <a class="formatLink" href="news.html?format=Approfondimento">
+                  <span class="badge badge--paper">Approfondimento</span>
+                  <span>Progettato per restare</span>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="assets/js/boot.js"></script>
+    <script type="module" src="assets/js/entry.js"></script>
+  </body>
+</html>

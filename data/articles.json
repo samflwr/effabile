@@ -1,0 +1,815 @@
+[
+  {
+    "id": "effabile-il-dicibile",
+    "title": "Effabile: l'arte di rendere dicibile il significato",
+    "dek": "La chiarezza non è minimalismo: è editoria. Nominare, inquadrare, scegliere cosa lasciare fuori.",
+    "format": "Approfondimento",
+    "topics": ["Linguaggio", "Design"],
+    "tags": ["editoriale", "chiarezza", "effabile", "struttura"],
+    "publishedAt": "2026-02-14T12:05:00Z",
+    "readingTimeMinutes": 10,
+    "author": { "name": "Effabile Studio", "role": "Editoriale" },
+    "cover": {
+      "src": "assets/img/cover-01.svg",
+      "alt": "Gradienti astratti blu e rosso caldo su texture carta",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Alcune cose sembrano ineffabili finché non scegli una cornice. *Effabile* è l'opposto: ciò che può essere detto, espresso e descritto."
+      },
+      {
+        "type": "p",
+        "text": "Nelle notizie la parte più dura raramente è la frase. È la selezione: che cosa entra, che cosa resta fuori. L'angolo. La soglia di prova. E l'umiltà di marcare l'incertezza senza trasformarla in nebbia."
+      },
+      { "type": "h2", "text": "Dicibile non significa semplice" },
+      {
+        "type": "p",
+        "text": "La complessità esiste. Il lavoro editoriale è renderla navigabile: etichette giuste, gerarchie chiare, ritmo. Non un feed. Un'edizione."
+      },
+      {
+        "type": "pullquote",
+        "quote": "La chiarezza è un sistema di design per la verità sotto vincolo.",
+        "by": "Effabile"
+      },
+      { "type": "h3", "text": "I formati sono promesse" },
+      {
+        "type": "p",
+        "text": "Un *Breve* promette velocità. Un'*Analisi* promette contesto. Un *Approfondimento* promette atmosfera e tempo. Una *Diretta* promette responsabilità: un registro di cosa cambia."
+      },
+      {
+        "type": "callout",
+        "tone": "info",
+        "title": "Effabile, in pratica",
+        "text": "Una check-list corta, ripetibile. Se un pezzo non la passa, si riedita.",
+        "items": [
+          "Definisci la tesi in una frase.",
+          "Mostra le prove: link, citazioni, date.",
+          "Dichiara l'incertezza: che cosa non sai ancora.",
+          "Rispetta l'attenzione: chiudi con un punto chiaro."
+        ]
+      },
+      { "type": "h2", "text": "Una redazione modulare, senza server" },
+      {
+        "type": "p",
+        "text": "Effabile è progettato come prodotto *static-first*. Le storie vivono in `data/articles.json`. La UI è fatta di componenti ES Module. Pubblicare è un gesto git: modifica, commit, push. Il resto lo fa [GitHub Pages](https://pages.github.com/)."
+      },
+      {
+        "type": "image",
+        "src": "assets/img/cover-02.svg",
+        "alt": "Copertina astratta con forme morbide e luce editoriale",
+        "caption": "Uno sfondo con profondità, un testo con calma.",
+        "credit": "Effabile"
+      },
+      {
+        "type": "chart",
+        "title": "Dove va l'attenzione (euristica)",
+        "note": "Un modello giocoso: i formati che invitano alla concentrazione tendono a guadagnarsela.",
+        "series": [
+          { "label": "Approfondimento", "value": 92 },
+          { "label": "Analisi", "value": 76 },
+          { "label": "Intervista", "value": 64 },
+          { "label": "Diretta", "value": 44 },
+          { "label": "Breve", "value": 32 }
+        ]
+      },
+      {
+        "type": "timeline",
+        "title": "Un ritmo di pubblicazione",
+        "events": [
+          {
+            "date": "2026-02-10T08:00:00Z",
+            "kind": "Bozza",
+            "title": "Scrivi a blocchi",
+            "text": "Modifica `data/articles.json` e verifica in locale."
+          },
+          {
+            "date": "2026-02-11T09:30:00Z",
+            "kind": "Revisione",
+            "title": "Apri una PR",
+            "text": "Titolo, tagli, gerarchie. Trattala come una scrivania."
+          },
+          {
+            "date": "2026-02-12T12:00:00Z",
+            "kind": "Pubblica",
+            "title": "Merge su main",
+            "text": "GitHub Pages spedisce l'edizione."
+          }
+        ]
+      },
+      { "type": "hr" },
+      {
+        "type": "p",
+        "text": "Il punto non è rendere tutto dicibile. È dire ciò che conta, con cura."
+      }
+    ]
+  },
+  {
+    "id": "segnali-lettori-editano-feed",
+    "title": "Segnali: i lettori stanno editando i propri feed",
+    "dek": "Salvataggi, code e pagine calme stanno sostituendo il refresh infinito.",
+    "format": "Breve",
+    "topics": ["Cultura"],
+    "tags": ["abitudini", "media", "attenzione"],
+    "publishedAt": "2026-02-13T18:25:00Z",
+    "readingTimeMinutes": 3,
+    "author": { "name": "A. Rinaldi", "role": "Reporter" },
+    "cover": {
+      "src": "assets/img/cover-02.svg",
+      "alt": "Forme morbide astratte in blu e rosso caldo",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "La tendenza silenziosa: le persone stanno usando le notizie meno come flusso e più come *biblioteca*."
+      },
+      {
+        "type": "p",
+        "text": "Liste di lettura ed edizioni salvate sono un dettaglio UX piccolo con un effetto grande: trasformano l'urgenza in intenzione."
+      },
+      {
+        "type": "factbox",
+        "title": "Che cosa è cambiato",
+        "items": [
+          { "label": "Comportamento default", "value": "Aprire un feed" },
+          { "label": "Nuovo comportamento", "value": "Salvare, raggruppare, finire" },
+          { "label": "Perché", "value": "Controllo e chiusura" }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Effabile spinge in quella direzione: salva un articolo, torna dopo. La UI dovrebbe ricordarsi ciò che volevi leggere."
+      }
+    ]
+  },
+  {
+    "id": "analisi-notizie-statiche",
+    "title": "Le notizie statiche non sono un ossimoro",
+    "dek": "Puoi pubblicare UX editoriale moderna su GitHub Pages: componenti modulari, storie strutturate, zero backend.",
+    "format": "Analisi",
+    "topics": ["Tecnologia", "Editoria"],
+    "tags": ["github-pages", "sito-statico", "modulare"],
+    "publishedAt": "2026-02-12T14:40:00Z",
+    "readingTimeMinutes": 6,
+    "author": { "name": "Effabile Studio", "role": "Ingegneria" },
+    "cover": {
+      "src": "assets/img/cover-03.svg",
+      "alt": "Forme geometriche arrotondate con gradienti sottili",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Statico non significa semplice. Significa prevedibile: meno parti mobili, meno modalità di fallimento."
+      },
+      { "type": "h2", "text": "Le storie strutturate battono i blob" },
+      {
+        "type": "p",
+        "text": "Se una storia è una lista di blocchi (paragrafo, citazione, grafico, galleria), puoi renderla ovunque. Questo è il cuore della pubblicazione modulare."
+      },
+      { "type": "h2", "text": "GitHub Pages come layer di pubblicazione" },
+      {
+        "type": "p",
+        "text": "Il repo è il tuo CMS. I commit sono la cronologia. Le PR sono la scrivania editoriale. Un server è opzionale."
+      },
+      {
+        "type": "timeline",
+        "title": "Un ritmo di deploy",
+        "events": [
+          {
+            "date": "2026-02-10T08:00:00Z",
+            "kind": "Bozza",
+            "title": "Scrivi i blocchi",
+            "text": "Modifica `data/articles.json` e verifica in locale."
+          },
+          {
+            "date": "2026-02-11T09:30:00Z",
+            "kind": "Revisione",
+            "title": "Apri una PR",
+            "text": "Trattala come desk: editing, tagli, lavoro sul titolo."
+          },
+          {
+            "date": "2026-02-12T12:00:00Z",
+            "kind": "Pubblica",
+            "title": "Merge su main",
+            "text": "GitHub Pages spedisce l'edizione."
+          }
+        ]
+      },
+      {
+        "type": "pullquote",
+        "quote": "Un buon sistema è quello che puoi spiegare a un nuovo editor in cinque minuti.",
+        "by": "Effabile Studio"
+      }
+    ]
+  },
+  {
+    "id": "intervista-interfacce-calm",
+    "title": "Intervista: progettare interfacce calme per menti occupate",
+    "dek": "Tipografia, spazio bianco e l'etica dell'attenzione. Conversazione con un editor digitale.",
+    "format": "Intervista",
+    "topics": ["Design"],
+    "tags": ["tipografia", "ux", "design-editoriale"],
+    "publishedAt": "2026-02-11T16:05:00Z",
+    "readingTimeMinutes": 7,
+    "author": { "name": "M. Conti", "role": "Intervistatore" },
+    "cover": {
+      "src": "assets/img/cover-01.svg",
+      "alt": "Gradienti astratti con base effetto carta",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Le interfacce migliori non chiedono attenzione. La meritano."
+      },
+      { "type": "h2", "text": "Sulla tipografia" },
+      { "type": "p", "text": "D: Che cosa rende un testo premium invece che rumoroso?" },
+      {
+        "type": "p",
+        "text": "R: Ritmo. Una misura forte. Un po' di spazio negativo. E un abbinamento tipografico che segnala intenzione: sans per l'UI, serif per il pensiero."
+      },
+      {
+        "type": "pullquote",
+        "quote": "Lo spazio bianco non è vuoto. È la parte che lascia respirare il significato.",
+        "by": "Editor digitale"
+      },
+      { "type": "h2", "text": "Sul movimento" },
+      { "type": "p", "text": "D: Animazioni?" },
+      {
+        "type": "p",
+        "text": "R: Solo quando spiegano la struttura. Rivelare l'edizione. Mostrare che la pagina ha capitoli. Mai animare per distrarre."
+      },
+      { "type": "h3", "text": "Una piccola regola" },
+      {
+        "type": "p",
+        "text": "Se un movimento non aiuta la comprensione, è marketing. Usalo raramente."
+      }
+    ]
+  },
+  {
+    "id": "diretta-log-edizione",
+    "title": "Diretta: l'edizione mentre si aggiorna",
+    "dek": "Un registro di ciò che è cambiato oggi (e perché).",
+    "format": "Diretta",
+    "topics": ["Edizione"],
+    "tags": ["aggiornamenti", "desk"],
+    "publishedAt": "2026-02-14T12:00:00Z",
+    "readingTimeMinutes": 4,
+    "author": { "name": "Desk", "role": "Aggiornamenti" },
+    "cover": {
+      "src": "assets/img/cover-02.svg",
+      "alt": "Gradienti morbidi con forme editoriali",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Le pagine in diretta dovrebbero sembrare un changelog: piccole, leggibili, responsabili."
+      },
+      {
+        "type": "timeline",
+        "title": "Oggi (UTC)",
+        "events": [
+          {
+            "date": "2026-02-14T12:05:00Z",
+            "kind": "Aggiunta",
+            "title": "Nuovo approfondimento pubblicato",
+            "text": "Un pezzo su come rendere dicibile il significato."
+          },
+          {
+            "date": "2026-02-14T12:40:00Z",
+            "kind": "Modifica",
+            "title": "Titolo ristretto",
+            "text": "Un aggettivo in meno, la tesi resta."
+          },
+          {
+            "date": "2026-02-14T13:10:00Z",
+            "kind": "Fix",
+            "title": "Scala tipografica ritoccata",
+            "text": "Migliorata la misura su mobile."
+          }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "È anche una lezione di prodotto: quando la pubblicazione è trasparente, la fiducia sale."
+      }
+    ]
+  },
+  {
+    "id": "approfondimento-parole-italiane",
+    "title": "Cinque parole italiane che dovrebbero esistere ovunque",
+    "dek": "Effabile è una. Eccone altre quattro per un editoriale moderno.",
+    "format": "Approfondimento",
+    "topics": ["Linguaggio", "Cultura"],
+    "tags": ["italiano", "parole", "significato"],
+    "publishedAt": "2026-02-09T10:15:00Z",
+    "readingTimeMinutes": 8,
+    "author": { "name": "L. Ferri", "role": "Editorialista" },
+    "cover": {
+      "src": "assets/img/cover-03.svg",
+      "alt": "Forme arrotondate con gradienti gentili",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Una lingua è un set di maniglie. Le parole buone ti fanno tenere emozioni complesse senza schiacciarle."
+      },
+      { "type": "h2", "text": "Effabile" },
+      {
+        "type": "p",
+        "text": "Ciò che può essere detto. Non solo pronunciabile, ma comunicabile: qualcosa che sopravvive al viaggio dalla mente alla pagina."
+      },
+      { "type": "h2", "text": "Una piccola galleria di atmosfera" },
+      {
+        "type": "gallery",
+        "title": "Carta, luce, calma",
+        "images": [
+          {
+            "src": "assets/img/cover-01.svg",
+            "alt": "Copertina astratta",
+            "caption": "Lo spazio bianco editoriale come umore."
+          },
+          {
+            "src": "assets/img/cover-02.svg",
+            "alt": "Copertina astratta",
+            "caption": "Un feed può sembrare un'edizione."
+          },
+          {
+            "src": "assets/img/cover-03.svg",
+            "alt": "Copertina astratta",
+            "caption": "Un brand può essere quieto e comunque tagliente."
+          }
+        ]
+      },
+      { "type": "h2", "text": "Due regole per adottare parole nuove" },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Usale in frasi: la parola deve vivere.",
+          "Attaccale a scelte reali: il vocabolario diventa cultura quando cambia i comportamenti."
+        ]
+      },
+      {
+        "type": "pullquote",
+        "quote": "Una parola è uno strumento. Una buona cambia ciò che noti.",
+        "by": "L. Ferri"
+      }
+    ]
+  },
+  {
+    "id": "breve-pubblicare-senza-cms",
+    "title": "Come pubblicare su Effabile (senza CMS)",
+    "dek": "Aggiungi un oggetto in data/articles.json, fai commit, GitHub Pages spedisce.",
+    "format": "Breve",
+    "topics": ["Editoria"],
+    "tags": ["workflow", "github", "pages"],
+    "publishedAt": "2026-02-08T08:05:00Z",
+    "readingTimeMinutes": 2,
+    "author": { "name": "Desk", "role": "Guida" },
+    "cover": {
+      "src": "assets/img/cover-02.svg",
+      "alt": "Copertina astratta minimale",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Effabile è volutamente semplice da operare: i dati sono contenuto, l'UI è codice, il repo è workflow."
+      },
+      {
+        "type": "factbox",
+        "title": "Passi di pubblicazione",
+        "items": [
+          { "label": "1. Aggiungi un articolo", "value": "Modifica `data/articles.json`" },
+          { "label": "2. Scegli una copertina", "value": "`assets/img/cover-01.svg` ecc." },
+          { "label": "3. Push su main", "value": "GitHub Pages distribuisce" }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "ok",
+        "title": "Suggerimento",
+        "text": "Mantieni le storie modulari: usa blocchi come `p`, `h2`, `pullquote`, `gallery`, `chart`. Il renderer fa il resto."
+      }
+    ]
+  },
+  {
+    "id": "analisi-editoriale-awwwards",
+    "title": "Un sistema editoriale da Awwwards, senza gimmick",
+    "dek": "Un look premium nasce da decisioni tipografiche, non dal rumore. Essere audaci, senza perdere leggibilità.",
+    "format": "Analisi",
+    "topics": ["Design", "Editoria"],
+    "tags": ["awwwards", "apple-like", "editoriale"],
+    "publishedAt": "2026-02-07T15:30:00Z",
+    "readingTimeMinutes": 5,
+    "author": { "name": "Effabile Studio", "role": "Design" },
+    "cover": {
+      "src": "assets/img/cover-01.svg",
+      "alt": "Copertina editoriale con luce a gradiente",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Premium è una sensazione che puoi auditare. È spaziatura, contrasto e una gerarchia visiva chiara."
+      },
+      { "type": "h2", "text": "Una pagina pulita può essere comunque cinematografica" },
+      {
+        "type": "p",
+        "text": "Usa uno sfondo con profondità (gradienti, grana, forme sottili), poi mantieni i piani di contenuto calmi. Il movimento deve rivelare struttura, non pubblicizzarsi."
+      },
+      { "type": "h2", "text": "Cosa ottimizza Effabile" },
+      {
+        "type": "chart",
+        "title": "Priorità di design (opinabili)",
+        "note": "Un prodotto di notizie dovrebbe servire prima la comprensione.",
+        "series": [
+          { "label": "Leggibilità", "value": 100 },
+          { "label": "Gerarchia", "value": 92 },
+          { "label": "Ritmo", "value": 82 },
+          { "label": "Delizia", "value": 64 },
+          { "label": "Trend", "value": 22 }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Un'euristica semplice: la pagina dovrebbe far capire che rispetta il tempo del lettore."
+      }
+    ]
+  },
+  {
+    "id": "indice-feature-non-dettaglio",
+    "title": "L'indice è una feature, non un dettaglio",
+    "dek": "Quando un articolo ha capitoli, il lettore sente di poterlo finire.",
+    "format": "Breve",
+    "topics": ["Design", "Prodotto"],
+    "tags": ["indice", "toc", "lettura", "gerarchia"],
+    "publishedAt": "2026-02-06T11:10:00Z",
+    "readingTimeMinutes": 3,
+    "author": { "name": "Desk", "role": "Nota" },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "L'indice non è una colonna laterale: è una promessa di struttura."
+      },
+      {
+        "type": "p",
+        "text": "Scorrere senza fine è ansia. I capitoli sono calma. Non è estetica: è *orientamento*."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Dai un nome alle sezioni (`h2` / `h3`).",
+          "Tieni i titoli brevi: 5-7 parole.",
+          "Fai sì che l'indice segua lo scorrimento."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "ok",
+        "title": "Test rapido",
+        "text": "Se puoi descrivere il pezzo con tre titoli, è già più leggibile.",
+        "items": ["Un titolo = una tesi.", "Una sezione = un'idea."]
+      },
+      {
+        "type": "p",
+        "text": "In Effabile lo vedi in azione: indice, barra di progresso e scorciatoie (premi `S` per cambiare stile di lettura)."
+      }
+    ]
+  },
+  {
+    "id": "analisi-home-come-copertina",
+    "title": "Home come copertina, non come griglia",
+    "dek": "L'edizione cura il contesto; la griglia infinita cura l'ansia.",
+    "format": "Analisi",
+    "topics": ["Editoria", "Prodotto"],
+    "tags": ["homepage", "edizione", "selezione", "gerarchia"],
+    "publishedAt": "2026-02-05T15:20:00Z",
+    "readingTimeMinutes": 6,
+    "author": { "name": "Effabile Studio", "role": "Prodotto" },
+    "cover": {
+      "src": "assets/img/cover-03.svg",
+      "alt": "Forme arrotondate con luce a gradiente e profondità",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Le homepage migliori non mostrano tutto. Mostrano cosa conta."
+      },
+      {
+        "type": "p",
+        "text": "Una scelta è un gesto di fiducia: **selezione** al posto di accumulo. Il lettore capisce subito dove guardare."
+      },
+      { "type": "h2", "text": "Edizione-first vs feed-first" },
+      {
+        "type": "p",
+        "text": "Il feed è una macchina. L'edizione è un'interpretazione. Uno scala bene; l'altra *rassicura*."
+      },
+      {
+        "type": "chart",
+        "title": "Due modelli a confronto (euristica)",
+        "note": "Non è scienza: è un modo per rendere visibili i trade-off.",
+        "series": [
+          { "label": "Feed infinito", "value": 35 },
+          { "label": "Edizione curata", "value": 86 },
+          { "label": "Ricerca interna", "value": 72 },
+          { "label": "Salvataggi", "value": 68 },
+          { "label": "Trasparenza (log)", "value": 61 }
+        ]
+      },
+      {
+        "type": "factbox",
+        "title": "Decisioni che cambiano il tono",
+        "items": [
+          { "label": "Prima schermata", "value": "3 storie, non 30" },
+          { "label": "Metadati", "value": "date, formato, tempo lettura" },
+          { "label": "Fine", "value": "chiusura: un ultimo paragrafo" }
+        ]
+      },
+      {
+        "type": "pullquote",
+        "quote": "Una copertina è una frase: se dici troppo, non dici nulla.",
+        "by": "Effabile"
+      },
+      { "type": "hr" },
+      {
+        "type": "p",
+        "text": "Questa scelta è coerente con il progetto: vedi il [manifesto](about.html)."
+      }
+    ]
+  },
+  {
+    "id": "intervista-misura-etica",
+    "title": "Intervista: la misura è un'etica",
+    "dek": "Ritmo, contrasti e la differenza fra \"bello\" e \"leggibile\".",
+    "format": "Intervista",
+    "topics": ["Design", "Linguaggio"],
+    "tags": ["tipografia", "ritmo", "accessibilità", "misura"],
+    "publishedAt": "2026-02-04T10:05:00Z",
+    "readingTimeMinutes": 7,
+    "author": { "name": "S. Neri", "role": "Intervistatrice" },
+    "cover": {
+      "src": "assets/img/cover-01.svg",
+      "alt": "Copertina editoriale con gradienti e texture carta",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Un tipografo ci spiega perché la leggibilità non è un gusto: è responsabilità."
+      },
+      { "type": "h2", "text": "Sulla misura" },
+      { "type": "p", "text": "D: Cos'è una \"misura\"?" },
+      {
+        "type": "p",
+        "text": "R: È la lunghezza della riga. Se è troppo lunga, perdi il ritorno a capo. Se è troppo corta, perdi il ritmo."
+      },
+      {
+        "type": "image",
+        "src": "assets/img/cover-03.svg",
+        "alt": "Forme arrotondate astratte su sfondo chiaro",
+        "caption": "Una misura confortevole: 60-75 caratteri. Non è dogma, è punto di partenza.",
+        "credit": "Effabile"
+      },
+      {
+        "type": "pullquote",
+        "quote": "La tipografia è un patto: io ti do ritmo, tu mi dai attenzione.",
+        "by": "Tipografo"
+      },
+      { "type": "h2", "text": "Sull'accessibilità" },
+      { "type": "p", "text": "D: E i dettagli come contrasto e motion?" },
+      {
+        "type": "p",
+        "text": "R: Il contrasto non è una scelta estetica: è accesso. E il movimento deve spiegare struttura, non rubare attenzione. `prefers-reduced-motion` esiste per un motivo."
+      },
+      {
+        "type": "callout",
+        "tone": "warn",
+        "title": "Errore comune",
+        "text": "Troppe famiglie, troppi pesi. Il risultato è rumore.",
+        "items": ["Scegli due famiglie (sans + serif).", "Definisci pochi pesi.", "Rendi le animazioni opzionali."]
+      },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Scegli due font (sans + serif).",
+          "Definisci una scala tipografica.",
+          "Prova su mobile.",
+          "Controlla contrasto e motion."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "notte-in-redazione-titolo",
+    "title": "Dentro una notte in redazione: come si stringe un titolo",
+    "dek": "Un titolo non riassume. Direziona.",
+    "format": "Approfondimento",
+    "topics": ["Editoria", "Cultura"],
+    "tags": ["titoli", "desk", "scrittura", "tagli"],
+    "publishedAt": "2026-02-03T19:45:00Z",
+    "readingTimeMinutes": 9,
+    "author": { "name": "Desk", "role": "Redazione" },
+    "cover": {
+      "src": "assets/img/cover-02.svg",
+      "alt": "Copertina astratta con forme morbide e luce calda",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Un titolo non riassume. Direziona. E ogni parola in più è un rischio."
+      },
+      {
+        "type": "p",
+        "text": "In una notte di desk, la domanda è sempre la stessa: *che cosa stiamo davvero dicendo?* Il resto è taglio."
+      },
+      { "type": "h2", "text": "Tre passaggi, sempre" },
+      {
+        "type": "list",
+        "ordered": true,
+        "items": [
+          "Identifica la tesi.",
+          "Togli l'aggettivo più facile.",
+          "Sostituisci l'astratto con il concreto."
+        ]
+      },
+      {
+        "type": "timeline",
+        "title": "Una micro-storia di desk",
+        "events": [
+          {
+            "date": "2026-02-03T20:00:00Z",
+            "kind": "20:00",
+            "title": "Prima proposta",
+            "text": "Un titolo pieno di promesse. Bello, ma fragile."
+          },
+          {
+            "date": "2026-02-03T20:12:00Z",
+            "kind": "20:12",
+            "title": "Taglio",
+            "text": "Via una parola. Il ritmo migliora. La tesi resta."
+          },
+          {
+            "date": "2026-02-03T20:28:00Z",
+            "kind": "20:28",
+            "title": "Verifica",
+            "text": "La promessa è sostenuta dal testo? Se no, si riedita."
+          }
+        ]
+      },
+      {
+        "type": "gallery",
+        "title": "Tre versioni, un solo senso",
+        "images": [
+          { "src": "assets/img/cover-01.svg", "alt": "Copertina astratta", "caption": "Versione 1: promette troppo." },
+          { "src": "assets/img/cover-02.svg", "alt": "Copertina astratta", "caption": "Versione 2: più concreta." },
+          { "src": "assets/img/cover-03.svg", "alt": "Copertina astratta", "caption": "Versione 3: essenziale." }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "info",
+        "title": "Regola di desk",
+        "text": "Se il titolo promette più di quanto il testo possa mantenere, perdi fiducia.",
+        "items": ["Promessa: cosa offre.", "Prova: dove lo dimostri.", "Chiusura: cosa resta."]
+      },
+      {
+        "type": "pullquote",
+        "quote": "Il titolo è una porta: se la fai troppo grande, entra rumore.",
+        "by": "Desk"
+      },
+      {
+        "type": "p",
+        "text": "Vuoi vedere i pezzi più curati in cima? In Notizie usa l'ordine per *Segnale*."
+      }
+    ]
+  },
+  {
+    "id": "diretta-note-prodotto-v0-1",
+    "title": "Diretta: note di prodotto (v0.1)",
+    "dek": "Un registro delle micro-decisioni: cosa cambia e perché.",
+    "format": "Diretta",
+    "topics": ["Prodotto"],
+    "tags": ["changelog", "ux", "roadmap", "offline"],
+    "publishedAt": "2026-02-02T12:30:00Z",
+    "readingTimeMinutes": 4,
+    "author": { "name": "Effabile Studio", "role": "Prodotto" },
+    "cover": {
+      "src": "assets/img/cover-03.svg",
+      "alt": "Forme geometriche con gradienti sottili",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Un registro pubblico delle micro-decisioni: cosa abbiamo cambiato e perché."
+      },
+      {
+        "type": "timeline",
+        "title": "Log (UTC)",
+        "events": [
+          {
+            "date": "2026-02-02T12:32:00Z",
+            "kind": "Aggiunta",
+            "title": "Manifest PWA",
+            "text": "Ora il sito espone `manifest.webmanifest`."
+          },
+          {
+            "date": "2026-02-02T12:41:00Z",
+            "kind": "Fix",
+            "title": "Rich text sicuro",
+            "text": "Supporto a link, corsivo, grassetto e `inline code` nei blocchi."
+          },
+          {
+            "date": "2026-02-02T12:55:00Z",
+            "kind": "Edit",
+            "title": "Palette comandi in italiano",
+            "text": "Testi e azioni tradotti e uniformati."
+          }
+        ]
+      },
+      {
+        "type": "factbox",
+        "title": "Prossimi test",
+        "items": [
+          { "label": "Prestazioni", "value": "offline e cache" },
+          { "label": "Contenuti", "value": "più articoli e temi" },
+          { "label": "Accessibilità", "value": "focus e contrasto" }
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Prova: apri Notizie, filtra per formato, salva un articolo e riapri la lista lettura."
+      }
+    ]
+  },
+  {
+    "id": "scrivere-json-senza-perdere-voce",
+    "title": "Scrivere in JSON senza perdere voce",
+    "dek": "Separare contenuto e presentazione non rende i testi freddi. Li rende riutilizzabili.",
+    "format": "Breve",
+    "topics": ["Tecnologia", "Editoria"],
+    "tags": ["json", "workflow", "blocchi", "modello-contenuti"],
+    "publishedAt": "2026-02-01T09:00:00Z",
+    "readingTimeMinutes": 4,
+    "author": { "name": "Desk", "role": "Guida" },
+    "cover": {
+      "src": "assets/img/cover-01.svg",
+      "alt": "Copertina astratta con texture carta",
+      "credit": "Effabile"
+    },
+    "blocks": [
+      {
+        "type": "p",
+        "style": "lede",
+        "text": "Separare contenuto e presentazione non rende i testi freddi. Li rende riutilizzabili."
+      },
+      {
+        "type": "p",
+        "text": "In Effabile un articolo è un oggetto: titolo, dek, metadati e poi `blocks`. Il trucco è ricordare che un blocco = un'idea."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Usa `h2` per i capitoli.",
+          "Metti una *pullquote* quando la frase regge da sola.",
+          "Usa `callout` per checklist e note.",
+          "Per i link: `[testo](https://...)`."
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "ok",
+        "title": "Regola semplice",
+        "text": "Se hai due idee, crea due blocchi. La pagina respirerà.",
+        "items": ["Una frase forte? `pullquote`.", "Una lista? `list`.", "Una verifica? `callout`."]
+      },
+      {
+        "type": "p",
+        "text": "Per vedere i blocchi disponibili: apri [blocks.js](assets/js/content/blocks.js). Poi aggiungi un nuovo articolo in `data/articles.json`: commit e push."
+      }
+    ]
+  }
+]

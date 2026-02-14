@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it" data-page="about">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f2" />
+    <title>Chi siamo | Effabile</title>
+    <meta name="description" content="Effabile: significato, manifesto e come funziona (senza server)." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/effabile.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Salta al contenuto</a>
+    <header id="site-header"></header>
+
+    <main id="main">
+      <section class="pageHead">
+        <div class="wrap pageHead__grid">
+          <div>
+            <p class="kicker">Chi siamo</p>
+            <h1 class="pageTitle">Effabile è il contrario di ineffabile.</h1>
+            <p class="pageLead">
+              <span class="italic">Aggettivo italiano</span> che descrive qualcosa che può essere detto,
+              espresso o descritto a parole. Indica ciò che è dicibile o comunicabile, ponendosi come il
+              contrario di <span class="italic">ineffabile</span>.
+            </p>
+          </div>
+
+          <div class="pageHead__panel">
+            <p class="kicker">Manifesto</p>
+            <p class="muted" style="margin:0">
+              Il design editoriale è una promessa: meno trucchi, più struttura. Meno feed, più
+              edizione. La fiducia del lettore si costruisce con leggibilità e trasparenza.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="lane">
+        <div class="wrap split">
+          <div class="panel reveal">
+            <div class="panel__head">
+              <h2 class="panel__title">Che cos'è</h2>
+              <p class="panel__sub">Un'interfaccia moderna per le notizie, tarata sull'attenzione.</p>
+            </div>
+            <p class="muted" style="margin:0">
+              Effabile è un sito editoriale con storie strutturate (a blocchi), formati multipli (Breve,
+              Analisi, Intervista, Approfondimento, Diretta) e una lettura premium e calma.
+            </p>
+          </div>
+
+          <div class="panel reveal">
+            <div class="panel__head">
+              <h2 class="panel__title">Come funziona (senza server)</h2>
+              <p class="panel__sub">Tutto è statico e compatibile con GitHub Pages.</p>
+            </div>
+            <p class="muted" style="margin:0">
+              I contenuti vivono in <span class="kbd">data/articles.json</span>. La UI è modulare (ES
+              modules). Pubblicare è un workflow git: modifica, commit, push.
+            </p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:14px">
+              <a class="btn btn--primary" href="news.html">Apri Notizie</a>
+              <button class="btn btn--ghost" type="button" data-action="open-palette">
+                Cerca <span class="kbd">⌘K</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="assets/js/boot.js"></script>
+    <script type="module" src="assets/js/entry.js"></script>
+  </body>
+</html>

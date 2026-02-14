@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it" data-page="story">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f2" />
+    <title>Articolo | Effabile</title>
+    <meta name="description" content="Pagina articolo Effabile." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/effabile.css" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Salta al contenuto</a>
+    <header id="site-header"></header>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar" id="progress-bar"></div>
+    </div>
+
+    <main id="main">
+      <article class="story" id="story" aria-live="polite">
+        <div class="wrap">
+          <div class="story__skeleton" id="story-skeleton">
+            <div class="skeleton skeleton--hero"></div>
+            <div class="skeleton skeleton--line"></div>
+            <div class="skeleton skeleton--line"></div>
+            <div class="skeleton skeleton--line skeleton--short"></div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <script src="assets/js/boot.js"></script>
+    <script type="module" src="assets/js/entry.js"></script>
+  </body>
+</html>
